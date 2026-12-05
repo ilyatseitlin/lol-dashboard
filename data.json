@@ -3,7 +3,7 @@
   "mock": false,
   "team": "КРОВЬ",
   "patch": "16.23",
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "queue": "flex",
   "window": 20,
   "repo": "#"
@@ -52,13 +52,6 @@
     "kda": 2.24
    },
    {
-    "id": "Tristana",
-    "name": "Tristana",
-    "games": 9,
-    "winrate": 0.56,
-    "kda": 2.22
-   },
-   {
     "id": "Nautilus",
     "name": "Nautilus",
     "games": 9,
@@ -78,6 +71,13 @@
     "games": 7,
     "winrate": 0.57,
     "kda": 2.69
+   },
+   {
+    "id": "Tristana",
+    "name": "Tristana",
+    "games": 7,
+    "winrate": 0.43,
+    "kda": 2.26
    },
    {
     "id": "Lulu",
@@ -336,17 +336,17 @@
    },
    "rankScore": 1334,
    "stats": {
-    "games": 20,
-    "winrate": 0.4,
-    "wins": 8,
+    "games": 18,
+    "winrate": 0.33,
+    "wins": 6,
     "losses": 12,
-    "kda": 2.2,
-    "csPerMin": 7.2,
-    "visionPerMin": 0.84,
-    "dmgPerMin": 741
+    "kda": 2.21,
+    "csPerMin": 7.3,
+    "visionPerMin": 0.85,
+    "dmgPerMin": 738
    },
    "formScore": 46,
-   "formDelta": 10,
+   "formDelta": 11,
    "lpHistory": [
     0,
     0,
@@ -363,9 +363,9 @@
     {
      "id": "Tristana",
      "name": "Tristana",
-     "games": 9,
-     "winrate": 0.56,
-     "kda": 2.22
+     "games": 7,
+     "winrate": 0.43,
+     "kda": 2.26
     },
     {
      "id": "Jinx",
@@ -485,7 +485,7 @@
   {
    "type": "good",
    "icon": "trend",
-   "title": "missiscox: Form Score вырос на 10",
+   "title": "missiscox: Form Score вырос на 11",
    "text": "Сравнение последних 10 игр с предыдущими 10."
   },
   {
