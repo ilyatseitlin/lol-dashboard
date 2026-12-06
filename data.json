@@ -3,7 +3,7 @@
   "mock": false,
   "team": "КРОВЬ",
   "patch": "16.23",
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "queue": "flex",
   "window": 20,
   "repo": "#"
@@ -73,13 +73,6 @@
     "kda": 2.69
    },
    {
-    "id": "Tristana",
-    "name": "Tristana",
-    "games": 7,
-    "winrate": 0.43,
-    "kda": 2.26
-   },
-   {
     "id": "Lulu",
     "name": "Lulu",
     "games": 6,
@@ -87,18 +80,25 @@
     "kda": 2.69
    },
    {
-    "id": "Jinx",
-    "name": "Jinx",
-    "games": 5,
-    "winrate": 0.0,
-    "kda": 1.66
-   },
-   {
     "id": "Sivir",
     "name": "Sivir",
     "games": 4,
     "winrate": 0.5,
     "kda": 2.81
+   },
+   {
+    "id": "Malphite",
+    "name": "Malphite",
+    "games": 4,
+    "winrate": 0.25,
+    "kda": 2.36
+   },
+   {
+    "id": "Nocturne",
+    "name": "Nocturne",
+    "games": 4,
+    "winrate": 0.25,
+    "kda": 3.5
    }
   ]
  },
@@ -336,17 +336,17 @@
    },
    "rankScore": 1334,
    "stats": {
-    "games": 18,
-    "winrate": 0.33,
-    "wins": 6,
-    "losses": 12,
-    "kda": 2.21,
-    "csPerMin": 7.3,
-    "visionPerMin": 0.85,
-    "dmgPerMin": 738
+    "games": 8,
+    "winrate": 0.25,
+    "wins": 2,
+    "losses": 6,
+    "kda": 2.5,
+    "csPerMin": 7.6,
+    "visionPerMin": 0.77,
+    "dmgPerMin": 848
    },
-   "formScore": 46,
-   "formDelta": 11,
+   "formScore": 50,
+   "formDelta": 0,
    "lpHistory": [
     0,
     0,
@@ -361,20 +361,6 @@
    ],
    "champions": [
     {
-     "id": "Tristana",
-     "name": "Tristana",
-     "games": 7,
-     "winrate": 0.43,
-     "kda": 2.26
-    },
-    {
-     "id": "Jinx",
-     "name": "Jinx",
-     "games": 5,
-     "winrate": 0.0,
-     "kda": 1.66
-    },
-    {
      "id": "Sivir",
      "name": "Sivir",
      "games": 4,
@@ -382,15 +368,15 @@
      "kda": 2.81
     },
     {
-     "id": "Jhin",
-     "name": "Jhin",
-     "games": 1,
-     "winrate": 1.0,
-     "kda": 6.67
+     "id": "Jinx",
+     "name": "Jinx",
+     "games": 3,
+     "winrate": 0.0,
+     "kda": 2.53
     },
     {
-     "id": "Caitlyn",
-     "name": "Caitlyn",
+     "id": "Tristana",
+     "name": "Tristana",
      "games": 1,
      "winrate": 0.0,
      "kda": 0.75
@@ -480,12 +466,6 @@
    "type": "good",
    "icon": "trend",
    "title": "Кera: Form Score вырос на 9",
-   "text": "Сравнение последних 10 игр с предыдущими 10."
-  },
-  {
-   "type": "good",
-   "icon": "trend",
-   "title": "missiscox: Form Score вырос на 11",
    "text": "Сравнение последних 10 игр с предыдущими 10."
   },
   {
