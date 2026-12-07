@@ -3,7 +3,7 @@
   "mock": false,
   "team": "КРОВЬ",
   "patch": "16.23",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "queue": "flex",
   "window": 20,
   "repo": "#"
@@ -80,13 +80,6 @@
     "kda": 2.69
    },
    {
-    "id": "Sivir",
-    "name": "Sivir",
-    "games": 4,
-    "winrate": 0.5,
-    "kda": 2.81
-   },
-   {
     "id": "Malphite",
     "name": "Malphite",
     "games": 4,
@@ -99,6 +92,13 @@
     "games": 4,
     "winrate": 0.25,
     "kda": 3.5
+   },
+   {
+    "id": "Diana",
+    "name": "Diana",
+    "games": 4,
+    "winrate": 0.25,
+    "kda": 3.33
    }
   ]
  },
@@ -336,16 +336,16 @@
    },
    "rankScore": 1334,
    "stats": {
-    "games": 8,
-    "winrate": 0.25,
-    "wins": 2,
-    "losses": 6,
-    "kda": 2.5,
-    "csPerMin": 7.6,
-    "visionPerMin": 0.77,
-    "dmgPerMin": 848
+    "games": 1,
+    "winrate": 0.0,
+    "wins": 0,
+    "losses": 1,
+    "kda": 4.0,
+    "csPerMin": 6.6,
+    "visionPerMin": 0.6,
+    "dmgPerMin": 1156
    },
-   "formScore": 50,
+   "formScore": 62,
    "formDelta": 0,
    "lpHistory": [
     0,
@@ -361,25 +361,11 @@
    ],
    "champions": [
     {
-     "id": "Sivir",
-     "name": "Sivir",
-     "games": 4,
-     "winrate": 0.5,
-     "kda": 2.81
-    },
-    {
      "id": "Jinx",
      "name": "Jinx",
-     "games": 3,
-     "winrate": 0.0,
-     "kda": 2.53
-    },
-    {
-     "id": "Tristana",
-     "name": "Tristana",
      "games": 1,
      "winrate": 0.0,
-     "kda": 0.75
+     "kda": 4.0
     }
    ]
   },
