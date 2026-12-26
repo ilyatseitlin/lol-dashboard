@@ -3,7 +3,7 @@
   "mock": false,
   "team": "КРОВЬ",
   "patch": "16.24",
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "queue": "flex",
   "window": 20,
   "repo": "#"
@@ -336,16 +336,16 @@
    },
    "rankScore": 1334,
    "stats": {
-    "games": 1,
-    "winrate": 0.0,
+    "games": 0,
+    "winrate": 0,
     "wins": 0,
-    "losses": 1,
-    "kda": 4.0,
-    "csPerMin": 6.6,
-    "visionPerMin": 0.6,
-    "dmgPerMin": 1156
+    "losses": 0,
+    "kda": 0,
+    "csPerMin": 0,
+    "visionPerMin": 0,
+    "dmgPerMin": 0
    },
-   "formScore": 62,
+   "formScore": 0,
    "formDelta": 0,
    "lpHistory": [
     0,
@@ -359,15 +359,7 @@
     0,
     0
    ],
-   "champions": [
-    {
-     "id": "Jinx",
-     "name": "Jinx",
-     "games": 1,
-     "winrate": 0.0,
-     "kda": 4.0
-    }
-   ]
+   "champions": []
   },
   {
    "id": "sup",
